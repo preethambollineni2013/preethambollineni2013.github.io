@@ -4,8 +4,6 @@
 
 **Welcome to my personal website repository.**
 
-**This website is built on part of** ***Star Dance Hack Club Challenge***
-
 ## Look My website here:  
 [***My Site***](https://preethambollineni2013.github.io/)
 
@@ -26,4 +24,4 @@
 
 *Last Changes Made : 12/10/2026 on 11 :30 AM*
 
-*For* ***Hack Club Star Dance***
+
